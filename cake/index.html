@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30-Day Content Plan for Bakers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: friendly expert handing a colleague a ready plan. IDEA: a teacher's month planner / lesson-plan notebook. PICTURE: a 4-week calendar strip that is the plan itself. COLOUR+TYPE: cream paper, dark ink, highlighter yellow; Poppins. LAYOUT: hero with calendar, then 4 week sections of day cards, closing note. */
+:root{color-scheme:light dark;--bg:light-dark(#F4EEE3,#15110e);--card:light-dark(#fffdf8,#221c17);--ink:light-dark(#15110e,#F4EEE3);--mute:light-dark(#6f655b,#b6aa9c);--line:light-dark(#e4dacb,#3a3129);--yel:#f5e15a;--yink:#15110e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+mark{background:var(--yel);color:var(--yink);padding:0 .2em;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:clamp(28px,5vw,64px) 0 28px}
+.hero .by{font-size:14px;color:var(--mute);margin-bottom:14px}
+.hero h1{font-size:clamp(32px,6vw,52px);font-weight:700}
+.hero p{max-width:640px;color:var(--mute);margin:16px 0 0}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:28px}
+.cal a{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1/1;border-radius:10px;padding:6px 8px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13px}
+.cal a b{font-size:clamp(14px,2.4vw,20px)}
+.cal a span{font-size:11px;color:var(--mute)}
+.cal a.r{background:var(--yel);color:var(--yink);border-color:var(--yel)}
+.cal a.r span{color:var(--yink)}
+.cal a.rest{opacity:.55}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;background:var(--card);border:1px solid var(--line)}
+.legend i.y{background:var(--yel);border-color:var(--yel)}
+.legend i.d{background:var(--ink);border-color:var(--ink)}
+.cal a.t{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cal a.t span{color:var(--bg);opacity:.8}
+.tag.trust{background:var(--ink);color:var(--bg)}
+.seen{font-size:13px}
+.seen a{color:var(--mute)}
+@media(max-width:600px){.cal a span{display:none}}
+</style>
+<header class="wrap hero">
+  <div class="by">A free plan from Anna Bart · @anna_zvn</div>
+  <h1>30 days of posts for <mark>bakers</mark></h1>
+  <p>People don't scroll for cakes. They scroll for the process, the story and the reaction. <b>Growth posts</b> bring new people: they're built on baking formats that got hundreds of thousands to millions of views this autumn. <b>Trust posts</b> make people order: your story, your prices, your clients' faces. Works for cakes, cookies, cupcakes, any home or small bakery.</p>
+  <nav class="cal" id="cal" aria-label="Days of the month"></nav>
+  <div class="legend"><span><i class="y"></i>Growth post</span><span><i class="d"></i>Trust post</span><span>Faded day = rest</span></div>
+</header>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 36px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.how h3{font-size:16px;margin-bottom:6px}
+.how p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:700px){.how{grid-template-columns:1fr}}
+</style>
+<section class="wrap">
+  <div class="how">
+    <div><h3>Film in batches</h3><p>Pick one baking day a week and film everything you make that day. Put your phone on a tripod above the table, you'll use the same angle all month.</p></div>
+    <div><h3>First 2 seconds</h3><p>Start with the hook line itself. No "hi guys". Put the text on screen in the first second: "Client: I trust you…", "What if no one orders?".</p></div>
+    <div><h3>Copy the format, not the video</h3><p>Each growth post links to a reel that went viral. Use the structure with your own cakes and your own story. Show clients' faces only with their permission.</p></div>
+  </div>
+</section>
+
+<style>
+.week{padding:8px 0 28px}
+.week h2{font-size:clamp(24px,4vw,34px);margin-bottom:4px}
+.week .sub{color:var(--mute);margin:0 0 16px}
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;scroll-margin-top:16px}
+.day .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.day .n{font-weight:700;font-size:14px}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--line);color:var(--ink);white-space:nowrap}
+.tag.reel{background:var(--yel);color:var(--yink)}
+.day .hook{font-weight:600;font-size:17px;line-height:1.35;margin:0 0 8px}
+.day p{margin:0 0 6px;font-size:14px}
+.day .k{color:var(--mute)}
+.day.rest{opacity:.7}
+@media(max-width:700px){.days{grid-template-columns:1fr}}
+</style>
+<main class="wrap" id="weeks"></main>
+
+<style>
+.end{margin:16px 0 56px;background:var(--ink);color:var(--bg);border-radius:18px;padding:clamp(22px,4vw,40px)}
+.end h2{font-size:clamp(24px,4vw,36px);margin-bottom:10px}
+.end p{margin:0 0 10px;max-width:640px;opacity:.9}
+.end .cta{display:inline-block;margin-top:8px;background:var(--yel);color:var(--yink);font-weight:600;padding:12px 18px;border-radius:12px;text-decoration:none}
+</style>
+<section class="wrap">
+  <div class="end">
+    <h2>Who made this plan</h2>
+    <p>Hi, I'm Anna. I started with three offline language schools, around 300 students. Then I opened an online English school for kids. Today I run an online school for teachers with over 25,000 students.</p>
+    <p>So I know how to turn a skill into a business that doesn't depend only on your hours, because I've done it myself, more than once.</p>
+    <p><b>Want me to look at your situation?</b> Send me <b>CALL</b> on Instagram. We'll have a short call, I'll look at where you are now and tell you what I'd focus on in your place: more orders, better prices, and what you could sell besides custom cakes.</p>
+    <a class="cta" href="https://www.instagram.com/anna_zvn/">Message me on Instagram @anna_zvn</a>
+  </div>
+</section>
+
+<script>
+{
+const W=[{"t": "Week 1 · Get noticed", "s": "Satisfying process videos bring new people. Two posts show who's behind the cakes.", "d": [["G", "Reel", "Client: \"I trust you with the design.\"", "Text on screen, then a fast transformation from a plain cake to the finished one. Music, no talking needed.", "\"Would you trust your baker like this?\"", "https://www.instagram.com/reel/DeLJoTmsYaQ", "746K views"], ["T", "Reel", "Why I started baking.", "Your story in 40 seconds: the first cake you sold, the moment you knew this could be more than a hobby.", "\"What's your favourite cake? 👇\"", "", ""], ["G", "Reel", "One sheet of cake → 24 dessert cups.", "B-roll over voiceover: cutting circles from one sheet cake, layering cups. Explain why it's smart for a small business.", "\"Save it for your next order.\"", "https://www.instagram.com/reel/Df3F7Nlv-Sb", "2.3M views"], ["G", "Reel", "Why I never decorate on the morning it's due.", "Decorating time-lapse + voiceover answering a common customer assumption. Calm, honest.", "\"Did you know this?\"", "https://www.instagram.com/reel/Ddr1IcaRfmt", "6.2M views"], ["T", "Reel", "A day of orders, start to finish.", "Morning to pickup: baking, decorating, packing, the client's face (with permission).", "\"Want one for your celebration? DM me CAKE.\"", "", ""], ["G", "Reel", "A 4-inch cake → 13 slices.", "Top-down: cut a small cake into neat pieces with a counter on screen. Loopable.", "\"Tag the friend who always cuts it wrong 😅\"", "https://www.instagram.com/reel/DgQvPdfyYv9", "272K views"], ["R", "Rest", "Rest day", "Reply to every comment. Write down what people ask about prices, flavours and dates.", "", "", ""]]}, {"t": "Week 2 · Real life of a baker", "s": "Relatable and honest. These get the most shares and comments.", "d": [["G", "Reel", "20 minutes before sending pics to my client…", "Show a mistake you spotted last minute, then the satisfying fix.", "\"Bakers, has this happened to you?\"", "https://www.instagram.com/reel/DgXqVWpALZ8", "5.9M views"], ["T", "Carousel", "3 things I'll never do", "No cake mix from a box, no last-minute orders without a fee, no copying another baker's design 1:1.", "\"Which one surprised you?\"", "", ""], ["G", "Reel", "\"What if no one orders?\"", "Text on screen over shots of your fridge full of orders. Emotional music, from doubt to pride.", "\"Small business owners, you're not alone.\"", "https://www.instagram.com/reel/DezUjphxYYT", "712K views on a 5K account"], ["G", "Reel", "\"You're wasting cake!\" Let me show you.", "Answer a common criticism with your process: carve the cake, show what happens to the offcuts.", "\"What should I answer next?\"", "https://www.instagram.com/reel/DfyWp1rOdbU", "127K views"], ["T", "Reel", "Why this cake costs €120.", "Show the hours: shopping, baking, cooling, decorating, delivery. Calm, no apologising.", "\"Did you expect it to take this long?\"", "", ""], ["G", "Reel", "Baker to baker: show me your last cake.", "Montage of your cakes + a text CTA inviting bakers to post theirs in the comments.", "\"Drop a photo of your last cake 👇\"", "https://www.instagram.com/reel/Df2zO34P-Dl", "17K views on a 555-follower account"], ["R", "Rest", "Rest day", "Check which posts got the most saves and shares. Plan one more like it.", "", "", ""]]}, {"t": "Week 3 · Show your skill", "s": "Process and tips. People save them and remember your name when they need a cake.", "d": [["G", "Reel", "A client asked me: can you make this flavour?", "Tell the story of an unusual request while frosting the cake.", "\"What flavour should I try next?\"", "https://www.instagram.com/reel/DgISPJyR5P0", "57K views on a 4K account"], ["T", "Carousel", "How to order a cake from me", "Step by step: when to book, how to choose a design, tasting, delivery or pickup.", "\"Questions? Ask below.\"", "", ""], ["G", "Reel", "Half a cake for half a year.", "Decorate a themed half-cake for a baby's 6-month party, with voiceover.", "\"Would you do a half-birthday?\"", "https://www.instagram.com/reel/DeM_3SlvD_B", "2M views"], ["G", "Reel", "How I transport a 3-tier cake.", "Setup, box, car, arrival. Satisfying and reassuring for wedding clients.", "\"Wedding couples, save this.\"", "https://www.instagram.com/reel/DeNXNK9o7BC", "137K views on a 4K account"], ["T", "Reel", "The question I get every week.", "\"How far in advance should I order?\" Answer in 30 seconds.", "\"Ask me your question 👇\"", "", ""], ["G", "Reel", "My dream job if money didn't matter.", "Aesthetic montage: pouring, baking, packing individual cakes. Text on screen, music.", "\"What's your dream job?\"", "https://www.instagram.com/reel/Dexv_7EtNim", "1.5M views"], ["R", "Rest", "Rest day", "Repost your best reel to stories with one line: why you made it.", "", "", ""]]}, {"t": "Week 4 · Turn followers into orders", "s": "Keep the growth formats, add posts that make people order and message you.", "d": [["G", "Reel", "Born to own a bakery, forced to bake as a hobby.", "Montage of your best bakes with this relatable text. Great for home bakers.", "\"Who else? 🙋‍♀️\"", "https://www.instagram.com/reel/Df960gitjSY", "148K views"], ["T", "Reel", "The reaction.", "Not the cake, the face of the person seeing it (with permission). That's what people pay for.", "\"Want this moment? DM me CAKE.\"", "", ""], ["G", "Reel", "Let's bake together + a little business update.", "Film a simple bake while you talk about your week: orders, a lesson learned.", "\"Should I share more behind the scenes?\"", "https://www.instagram.com/reel/DgVxKt-Svzf", "92K views"], ["T", "Reel", "My cakes are NOT for you if…", "3 honest points (e.g. you need it tomorrow, you want the cheapest option). Filters and builds trust.", "", "", ""], ["G", "Reel", "Client: \"Surprise me.\"", "Repeat your best transformation format with a new cake.", "\"Would you say 'surprise me'?\"", "https://www.instagram.com/reel/DeLJoTmsYaQ", "your best format again"], ["T", "Story", "Behind the scenes: a busy order day", "3–4 stories: your list, the kitchen, one finished cake, a message from a happy client (with permission).", "\"Reply CAKE to this story.\"", "", ""], ["G", "Reel", "\"What if no one orders?\" Part 2", "A month later: show how many orders you've had since. Honest and hopeful.", "\"Small business owners, how's your month?\"", "https://www.instagram.com/reel/Dgd5dHjB5TG", "30K views on a new account"], ["T", "Reel", "Comment MENU and I'll send you my flavours and prices.", "A simple PDF or page with flavours, sizes and starting prices. You start a conversation.", "Keyword in the caption too.", "", ""], ["T", "Reel", "What I learned from 30 days of posting", "Be honest: what worked, what didn't, what's next.", "\"Follow to see month two.\"", "", ""]]}];
+let i=0;const cal=document.getElementById('cal'),weeks=document.getElementById('weeks');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let calHtml='',wHtml='';
+W.forEach((w,wi)=>{
+  let cards='';
+  w.d.forEach(d=>{i++;const [k,f,h,what,cta,url,seen]=d;const cls=k==='G'?'r':(k==='T'?'t':'rest');const kind=k==='G'?'Growth':(k==='T'?'Trust':'Rest');
+    calHtml+=`<a class="${cls}" href="#day${i}"><b>${i}</b><span>${kind}</span></a>`;
+    cards+=`<article class="day${k==='R'?' rest':''}" id="day${i}"><div class="top"><span class="n">Day ${i} · ${esc(f)}</span><span class="tag${k==='G'?' reel':(k==='T'?' trust':'')}">${kind}</span></div><p class="hook">${esc(h)}</p><p>${esc(what)}</p>${cta?`<p class="k">CTA: ${esc(cta)}</p>`:''}${url?`<p class="seen"><a href="${esc(url)}">See the format that worked${seen?' · '+esc(seen):''} ↗</a></p>`:''}</article>`;});
+  wHtml+=`<section class="week"><h2>${esc(w.t)}</h2><p class="sub">${esc(w.s)}</p><div class="days">${cards}</div></section>`;
+});
+cal.innerHTML=calHtml;weeks.innerHTML=wHtml;
+}
+</script>
+</body>
+</html>
