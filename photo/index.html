@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30-Day Content Plan for Photographers</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: friendly expert handing a colleague a ready plan. IDEA: a teacher's month planner / lesson-plan notebook. PICTURE: a 4-week calendar strip that is the plan itself. COLOUR+TYPE: cream paper, dark ink, highlighter yellow; Poppins. LAYOUT: hero with calendar, then 4 week sections of day cards, closing note. */
+:root{color-scheme:light dark;--bg:light-dark(#F4EEE3,#15110e);--card:light-dark(#fffdf8,#221c17);--ink:light-dark(#15110e,#F4EEE3);--mute:light-dark(#6f655b,#b6aa9c);--line:light-dark(#e4dacb,#3a3129);--yel:#f5e15a;--yink:#15110e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+mark{background:var(--yel);color:var(--yink);padding:0 .2em;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:clamp(28px,5vw,64px) 0 28px}
+.hero .by{font-size:14px;color:var(--mute);margin-bottom:14px}
+.hero h1{font-size:clamp(32px,6vw,52px);font-weight:700}
+.hero p{max-width:640px;color:var(--mute);margin:16px 0 0}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:28px}
+.cal a{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1/1;border-radius:10px;padding:6px 8px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13px}
+.cal a b{font-size:clamp(14px,2.4vw,20px)}
+.cal a span{font-size:11px;color:var(--mute)}
+.cal a.r{background:var(--yel);color:var(--yink);border-color:var(--yel)}
+.cal a.r span{color:var(--yink)}
+.cal a.rest{opacity:.55}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;background:var(--card);border:1px solid var(--line)}
+.legend i.y{background:var(--yel);border-color:var(--yel)}
+.legend i.d{background:var(--ink);border-color:var(--ink)}
+.cal a.t{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cal a.t span{color:var(--bg);opacity:.8}
+.tag.trust{background:var(--ink);color:var(--bg)}
+.seen{font-size:13px}
+.seen a{color:var(--mute)}
+@media(max-width:600px){.cal a span{display:none}}
+</style>
+<header class="wrap hero">
+  <div class="by">A free plan from Anna Bart · @anna_zvn</div>
+  <h1>30 days of posts for <mark>photographers</mark></h1>
+  <p>People don't scroll for photos. They scroll for the behind the scenes, the story and the reaction. <b>Growth posts</b> bring new people: they're built on photography formats that got hundreds of thousands to millions of views this autumn. <b>Trust posts</b> make people book: your story, your prices, your clients' faces. Works for portrait, family and wedding photographers.</p>
+  <nav class="cal" id="cal" aria-label="Days of the month"></nav>
+  <div class="legend"><span><i class="y"></i>Growth post</span><span><i class="d"></i>Trust post</span><span>Faded day = rest</span></div>
+</header>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 36px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.how h3{font-size:16px;margin-bottom:6px}
+.how p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:700px){.how{grid-template-columns:1fr}}
+</style>
+<section class="wrap">
+  <div class="how">
+    <div><h3>Film in batches</h3><p>Put a second phone on a tripod at every shoot this month, or ask someone to film you. The behind the scenes is your content.</p></div>
+    <div><h3>First 2 seconds</h3><p>Start with the hook line itself. No "hi guys". Put the text on screen in the first second: "When a client doesn't smile…", "Steal this shot idea".</p></div>
+    <div><h3>Copy the format, not the video</h3><p>Each growth post links to a reel that went viral. Use the structure with your own shoots and your own story. Show clients only with their permission.</p></div>
+  </div>
+</section>
+
+<style>
+.week{padding:8px 0 28px}
+.week h2{font-size:clamp(24px,4vw,34px);margin-bottom:4px}
+.week .sub{color:var(--mute);margin:0 0 16px}
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;scroll-margin-top:16px}
+.day .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.day .n{font-weight:700;font-size:14px}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--line);color:var(--ink);white-space:nowrap}
+.tag.reel{background:var(--yel);color:var(--yink)}
+.day .hook{font-weight:600;font-size:17px;line-height:1.35;margin:0 0 8px}
+.day p{margin:0 0 6px;font-size:14px}
+.day .k{color:var(--mute)}
+.day.rest{opacity:.7}
+@media(max-width:700px){.days{grid-template-columns:1fr}}
+</style>
+<main class="wrap" id="weeks"></main>
+
+<style>
+.end{margin:16px 0 56px;background:var(--ink);color:var(--bg);border-radius:18px;padding:clamp(22px,4vw,40px)}
+.end h2{font-size:clamp(24px,4vw,36px);margin-bottom:10px}
+.end p{margin:0 0 10px;max-width:640px;opacity:.9}
+.end .cta{display:inline-block;margin-top:8px;background:var(--yel);color:var(--yink);font-weight:600;padding:12px 18px;border-radius:12px;text-decoration:none}
+</style>
+<section class="wrap">
+  <div class="end">
+    <h2>Who made this plan</h2>
+    <p>Hi, I'm Anna. I started with three offline language schools, around 300 students. Then I opened an online English school for kids. Today I run an online school for teachers with over 25,000 students.</p>
+    <p>So I know how to turn a skill into a business that doesn't depend only on your hours, because I've done it myself, more than once.</p>
+    <p><b>Want me to look at your situation?</b> Send me <b>CALL</b> on Instagram. We'll have a short call, I'll look at where you are now and tell you what I'd focus on in your place: more bookings, better prices, and what you could sell besides photoshoots.</p>
+    <a class="cta" href="https://www.instagram.com/anna_zvn/">Message me on Instagram @anna_zvn</a>
+  </div>
+</section>
+
+<script>
+{
+const W=[{"t": "Week 1 · Get noticed", "s": "Behind the scenes + the final shot is the format that brings new people. Two posts show who's behind the camera.", "d": [["G", "Reel", "When a client doesn't smile, I use a shoe.", "Show your weird trick to make people laugh, then cut to the final portrait.", "\"What's your trick? 👇\"", "https://www.instagram.com/reel/DdRSGiWNBu3", "12.3M views"], ["T", "Reel", "Why I picked up a camera.", "Your story in 40 seconds: the first photo you were proud of, the first time someone paid you.", "\"How did you start?\"", "", ""], ["G", "Reel", "\"Do I look weird in front of the camera?\"", "Montage of you kneeling, lying down, climbing to get the shot. Music only.", "\"Photographers, show me yours 😂\"", "https://www.instagram.com/reel/DgEjw-gPWi5", "115K views on a 1K account"], ["G", "Reel", "Steal this shot idea.", "Show the setup (props, angle, light), then the final photo. Loopable.", "\"Save it for your next shoot.\"", "https://www.instagram.com/reel/DecvSgEz8px", "2.3M views"], ["T", "Reel", "What's in my bag (and what I never use).", "Your gear in 30 seconds, one thing you bought and never use.", "\"What would you add?\"", "", ""], ["G", "Reel", "The messy angle vs. the final photo.", "You on the floor in a chaotic shot → cut to the polished result.", "\"Guess how I got this shot.\"", "https://www.instagram.com/reel/Df8SVANstwh", "66K views on a 6K account"], ["R", "Rest", "Rest day", "Reply to every comment. Write down what people ask about prices, dates and locations.", "", "", ""]]}, {"t": "Week 2 · Real life of a photographer", "s": "Relatable and honest. These get shared by clients and other photographers.", "d": [["G", "Reel", "\"Oh you're a photographer? Can I see your work?\"", "A silly clip of you, then a fast cut to your best photos.", "\"Tag a photographer friend.\"", "https://www.instagram.com/reel/DgVmtXTus63", "689K views"], ["T", "Carousel", "3 things I'll never do", "No sending every raw file, no shooting without a contract, no editing faces without asking.", "\"Which one surprised you?\"", "", ""], ["G", "Reel", "\"They say I get in the way. It took 1 minute.\"", "Film yourself directing a group, then show the result.", "\"Clients, did you know this?\"", "https://www.instagram.com/reel/DgOIJJAhWnx", "171K views on a 4K account"], ["G", "Reel", "How I photograph love.", "Handheld BTS of you moving around a couple, then the final images.", "\"Save it for your shoot.\"", "https://www.instagram.com/reel/DgVtTg2xOmH", "159K views on a 551-follower account"], ["T", "Reel", "Why a photoshoot costs what it costs.", "Show the hours: planning, shooting, culling, editing, delivery. Calm, no apologising.", "\"Did you know it takes this long?\"", "", ""], ["G", "Reel", "\"The client said do whatever you want. So I did.\"", "Short BTS of a creative idea, then a montage of the results.", "\"Would you let me?\"", "https://www.instagram.com/reel/DgP4IOqyAI1", "383K views"], ["R", "Rest", "Rest day", "Check which posts got the most saves and shares. Plan one more like them.", "", "", ""]]}, {"t": "Week 3 · Show your skill", "s": "Posing and tips. People save them and remember your name when they need a photographer.", "d": [["G", "Reel", "\"Can you make our Pinterest board real?\"", "Directing a couple pose by pose, with the final shot after each.", "\"Send this to your partner.\"", "https://www.instagram.com/reel/DgrGJJQhqEX", "1.5M views"], ["T", "Carousel", "How to prepare for a photoshoot with me", "What to wear, how to choose a location, what happens on the day, when you get the photos.", "\"Questions? Ask below.\"", "", ""], ["G", "Reel", "When the bride wants the kiss shot from the back.", "Show the awkward way you get a shot, then the beautiful result. Repeat 2–3 times.", "\"Which one is your favourite?\"", "https://www.instagram.com/reel/Df-l22Jhi7k", "705K views on a 4K account"], ["G", "Reel", "POV: the most emotional shoot I've ever done.", "Hook text, then a montage of photos set to calm music.", "\"Do you want photos like this?\"", "https://www.instagram.com/reel/Df82qeJx8wd", "746K views"], ["T", "Reel", "The question I get every week.", "\"I'm awkward in photos, what do I do?\" Answer in 30 seconds with 2 tricks.", "\"Ask me your question 👇\"", "", ""], ["G", "Reel", "An easy content hack for photographers.", "Show your camera screen with BTS clips and tell other photographers how to reuse them.", "\"Save this for later.\"", "https://www.instagram.com/reel/Df5fqqwhW5i", "23K views on a 3K account"], ["R", "Rest", "Rest day", "Repost your best reel to stories with one line: why you made it.", "", "", ""]]}, {"t": "Week 4 · Turn followers into bookings", "s": "Keep the growth formats, add posts that make people book and message you.", "d": [["G", "Reel", "25 ways to get clients as a photographer.", "Talk to camera, numbers appear on screen. Speaks to other photographers and shows you know business.", "\"Which one will you try?\"", "https://www.instagram.com/reel/DdJanvjBHZL", "61K views on a 2K account"], ["T", "Reel", "The reaction.", "The client seeing their photos for the first time (with permission). That's what people pay for.", "\"Want this moment? DM me PHOTO.\"", "", ""], ["G", "Reel", "What I'd post if I wanted to grow as a photographer.", "Talk to camera with 5 ideas and examples on screen.", "\"Which one are you missing?\"", "https://www.instagram.com/reel/Deu7Qheh8JI", "22K views on an 818-follower account"], ["T", "Reel", "My photos are NOT for you if…", "3 honest points (e.g. you want 1,000 edited photos, you want them tomorrow). Filters and builds trust.", "", "", ""], ["G", "Reel", "Another \"how I got this shot\".", "Repeat your best BTS → result format with a new shoot.", "\"Guess the trick.\"", "https://www.instagram.com/reel/DdRSGiWNBu3", "your best format again"], ["T", "Story", "Behind the scenes: a shoot day", "3–4 stories: your bag, the location, one sneak peek, a message from a happy client (with permission).", "\"Reply PHOTO to this story.\"", "", ""], ["G", "Reel", "Steal this shot idea, part 2.", "Another simple setup and result, maybe for the season.", "\"Save it.\"", "https://www.instagram.com/reel/DecvSgEz8px", "your best format again"], ["T", "Reel", "Comment PRICES and I'll send you my packages.", "A simple page with your packages and starting prices. You start a conversation.", "Keyword in the caption too.", "", ""], ["T", "Reel", "What I learned from 30 days of posting", "Be honest: what worked, what didn't, what's next.", "\"Follow to see month two.\"", "", ""]]}];
+let i=0;const cal=document.getElementById('cal'),weeks=document.getElementById('weeks');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let calHtml='',wHtml='';
+W.forEach((w,wi)=>{
+  let cards='';
+  w.d.forEach(d=>{i++;const [k,f,h,what,cta,url,seen]=d;const cls=k==='G'?'r':(k==='T'?'t':'rest');const kind=k==='G'?'Growth':(k==='T'?'Trust':'Rest');
+    calHtml+=`<a class="${cls}" href="#day${i}"><b>${i}</b><span>${kind}</span></a>`;
+    cards+=`<article class="day${k==='R'?' rest':''}" id="day${i}"><div class="top"><span class="n">Day ${i} · ${esc(f)}</span><span class="tag${k==='G'?' reel':(k==='T'?' trust':'')}">${kind}</span></div><p class="hook">${esc(h)}</p><p>${esc(what)}</p>${cta?`<p class="k">CTA: ${esc(cta)}</p>`:''}${url?`<p class="seen"><a href="${esc(url)}">See the format that worked${seen?' · '+esc(seen):''} ↗</a></p>`:''}</article>`;});
+  wHtml+=`<section class="week"><h2>${esc(w.t)}</h2><p class="sub">${esc(w.s)}</p><div class="days">${cards}</div></section>`;
+});
+cal.innerHTML=calHtml;weeks.innerHTML=wHtml;
+}
+</script>
+</body>
+</html>

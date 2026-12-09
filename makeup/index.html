@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>30-Day Content Plan for Makeup Artists</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap">
+<style>
+/* VOICE: friendly expert handing a colleague a ready plan. IDEA: a teacher's month planner / lesson-plan notebook. PICTURE: a 4-week calendar strip that is the plan itself. COLOUR+TYPE: cream paper, dark ink, highlighter yellow; Poppins. LAYOUT: hero with calendar, then 4 week sections of day cards, closing note. */
+:root{color-scheme:light dark;--bg:light-dark(#F4EEE3,#15110e);--card:light-dark(#fffdf8,#221c17);--ink:light-dark(#15110e,#F4EEE3);--mute:light-dark(#6f655b,#b6aa9c);--line:light-dark(#e4dacb,#3a3129);--yel:#f5e15a;--yink:#15110e}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Poppins,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1040px;margin:0 auto;padding:0 max(5vw,16px)}
+h1,h2,h3{line-height:1.08;text-wrap:balance;margin:0}
+mark{background:var(--yel);color:var(--yink);padding:0 .2em;border-radius:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{padding:clamp(28px,5vw,64px) 0 28px}
+.hero .by{font-size:14px;color:var(--mute);margin-bottom:14px}
+.hero h1{font-size:clamp(32px,6vw,52px);font-weight:700}
+.hero p{max-width:640px;color:var(--mute);margin:16px 0 0}
+.cal{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin-top:28px}
+.cal a{display:flex;flex-direction:column;justify-content:space-between;aspect-ratio:1/1;border-radius:10px;padding:6px 8px;background:var(--card);border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:13px}
+.cal a b{font-size:clamp(14px,2.4vw,20px)}
+.cal a span{font-size:11px;color:var(--mute)}
+.cal a.r{background:var(--yel);color:var(--yink);border-color:var(--yel)}
+.cal a.r span{color:var(--yink)}
+.cal a.rest{opacity:.55}
+.legend{display:flex;gap:16px;flex-wrap:wrap;font-size:13px;color:var(--mute);margin-top:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-1px;margin-right:6px;background:var(--card);border:1px solid var(--line)}
+.legend i.y{background:var(--yel);border-color:var(--yel)}
+.legend i.d{background:var(--ink);border-color:var(--ink)}
+.cal a.t{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.cal a.t span{color:var(--bg);opacity:.8}
+.tag.trust{background:var(--ink);color:var(--bg)}
+.seen{font-size:13px}
+.seen a{color:var(--mute)}
+@media(max-width:600px){.cal a span{display:none}}
+</style>
+<header class="wrap hero">
+  <div class="by">A free plan from Anna Bart · @anna_zvn</div>
+  <h1>30 days of posts for <mark>makeup artists</mark></h1>
+  <p>People don't scroll for makeup. They scroll for the transformation, the story and the reaction. <b>Growth posts</b> bring new people: they're built on makeup formats that got hundreds of thousands to millions of views this autumn. <b>Trust posts</b> make people book: your story, your prices, your clients' faces. Works for bridal, event and editorial makeup artists.</p>
+  <nav class="cal" id="cal" aria-label="Days of the month"></nav>
+  <div class="legend"><span><i class="y"></i>Growth post</span><span><i class="d"></i>Trust post</span><span>Faded day = rest</span></div>
+</header>
+
+<style>
+.how{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:8px 0 36px}
+.how div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px}
+.how h3{font-size:16px;margin-bottom:6px}
+.how p{margin:0;font-size:14px;color:var(--mute)}
+@media(max-width:700px){.how{grid-template-columns:1fr}}
+</style>
+<section class="wrap">
+  <div class="how">
+    <div><h3>Film in batches</h3><p>Film every client you can this month (with permission). One phone on a tripod next to your chair, same angle every time.</p></div>
+    <div><h3>First 2 seconds</h3><p>Start with the hook line itself. No "hi guys". Put the text on screen in the first second: "I just want to look fresh…", "Make me a bride…".</p></div>
+    <div><h3>Copy the format, not the video</h3><p>Each growth post links to a reel that went viral. Use the structure with your own clients and your own story. Show clients' faces only with their permission.</p></div>
+  </div>
+</section>
+
+<style>
+.week{padding:8px 0 28px}
+.week h2{font-size:clamp(24px,4vw,34px);margin-bottom:4px}
+.week .sub{color:var(--mute);margin:0 0 16px}
+.days{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.day{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px;scroll-margin-top:16px}
+.day .top{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px}
+.day .n{font-weight:700;font-size:14px}
+.tag{font-size:12px;font-weight:600;border-radius:999px;padding:3px 10px;background:var(--line);color:var(--ink);white-space:nowrap}
+.tag.reel{background:var(--yel);color:var(--yink)}
+.day .hook{font-weight:600;font-size:17px;line-height:1.35;margin:0 0 8px}
+.day p{margin:0 0 6px;font-size:14px}
+.day .k{color:var(--mute)}
+.day.rest{opacity:.7}
+@media(max-width:700px){.days{grid-template-columns:1fr}}
+</style>
+<main class="wrap" id="weeks"></main>
+
+<style>
+.end{margin:16px 0 56px;background:var(--ink);color:var(--bg);border-radius:18px;padding:clamp(22px,4vw,40px)}
+.end h2{font-size:clamp(24px,4vw,36px);margin-bottom:10px}
+.end p{margin:0 0 10px;max-width:640px;opacity:.9}
+.end .cta{display:inline-block;margin-top:8px;background:var(--yel);color:var(--yink);font-weight:600;padding:12px 18px;border-radius:12px;text-decoration:none}
+</style>
+<section class="wrap">
+  <div class="end">
+    <h2>Who made this plan</h2>
+    <p>Hi, I'm Anna. I started with three offline language schools, around 300 students. Then I opened an online English school for kids. Today I run an online school for teachers with over 25,000 students.</p>
+    <p>So I know how to turn a skill into a business that doesn't depend only on your hours, because I've done it myself, more than once.</p>
+    <p><b>Want me to look at your situation?</b> Send me <b>CALL</b> on Instagram. We'll have a short call, I'll look at where you are now and tell you what I'd focus on in your place: more bookings, better prices, and what you could sell besides your time in the chair.</p>
+    <a class="cta" href="https://www.instagram.com/anna_zvn/">Message me on Instagram @anna_zvn</a>
+  </div>
+</section>
+
+<script>
+{
+const W=[{"t": "Week 1 · Get noticed", "s": "Transformations and real moments with clients bring new people. Two posts show who's behind the brush.", "d": [["G", "Reel", "\"I just want to look fresh. Not orange.\"", "Text on screen with the client's worry, then cut to the finished look and her relieved reaction. Music only.", "\"What's your biggest makeup fear? 👇\"", "https://www.instagram.com/reel/DfiCesdIznq", "1.2M views on a 6K account"], ["T", "Reel", "Why I became a makeup artist.", "Your story in 40 seconds: the first face you did for money, the moment you knew this was your job.", "\"How long have you been doing makeup?\"", "", ""], ["G", "Reel", "POV: your bride isn't sure about her makeup.", "Film a real (calm) moment where a client asks for a change and you adjust it. Shows you listen.", "\"Brides, would you speak up?\"", "https://www.instagram.com/reel/De7dL4yta72", "1.7M views on a 5K account"], ["G", "Reel", "7am → midnight: a wedding Saturday.", "Fast montage with time stamps: kit, first bride, touch-ups, the party. Music only.", "\"Want to see a full day?\"", "https://www.instagram.com/reel/Ddh3ihWgRqf", "1.1M views on a 3K account"], ["T", "Reel", "What's in my kit (and what I'll never use).", "Open your kit, 5 products you trust, 1 you never use on clients and why.", "\"Want my full list? Comment KIT.\"", "", ""], ["G", "Reel", "\"Make me a bride…\"", "Before in a robe → one transition cut → bridal look. Simple and loopable.", "\"Save it for your wedding day.\"", "https://www.instagram.com/reel/DgE3Z9ASm3I", "67K views on a 9K account"], ["R", "Rest", "Rest day", "Reply to every comment. Write down what people ask about prices, dates and trials.", "", "", ""]]}, {"t": "Week 2 · Real life of a makeup artist", "s": "Relatable and honest. These get the most shares from other artists and brides.", "d": [["G", "Reel", "POV: you need clients to make content, but you need content to get clients.", "Static shot of you working, the text does the job. Funny sound.", "\"Makeup artists, be honest 😭\"", "https://www.instagram.com/reel/Dgc3FwSxnOS", "93K views on a 4K account"], ["T", "Carousel", "3 things I'll never do", "No glitter without asking, no new products on a wedding day, no skipping a trial for brides.", "\"Which one surprised you?\"", "", ""], ["G", "Reel", "Watch my bride give me feedback at her trial.", "Real trial: she says what to change, you change it. Text steps on screen.", "\"Brides, do you book a trial?\"", "https://www.instagram.com/reel/DgsuwPUKBhw", "60K views on a 3K account"], ["G", "Reel", "\"No one will book you after one photo.\"", "Say it to camera, then show a fast montage of your best looks.", "\"Agree or disagree?\"", "https://www.instagram.com/reel/DgBFKOmvLAs", "50K views"], ["T", "Reel", "Why bridal makeup costs what it costs.", "Show the hours: trial, travel, kit, early start, touch-ups. Calm, no apologising.", "\"Did you know it takes this long?\"", "", ""], ["G", "Reel", "POV: you trust the process.", "Fast cuts of a full glam, step by step, ending on the reveal.", "\"Which step surprised you?\"", "https://www.instagram.com/reel/Df5ynunyakl", "94K views"], ["R", "Rest", "Rest day", "Check which posts got the most saves and shares. Plan one more like them.", "", "", ""]]}, {"t": "Week 3 · Show your skill", "s": "Tips and process. People save them and remember your name when they need a makeup artist.", "d": [["G", "Reel", "Glam for an event, every product on screen.", "Beat-synced cuts, product name over each step. Ends on the final look.", "\"Comment for the product list.\"", "https://www.instagram.com/reel/DeV-nStTDVp", "100K views on a 4K account"], ["T", "Carousel", "How to book your wedding makeup with me", "When to book, trial, timing on the day, touch-up kit.", "\"Questions? Ask below.\"", "", ""], ["G", "Reel", "Work a wedding with me.", "Short clips of the process plus your chat with the bride. Casual, real.", "\"Want to see more weddings?\"", "https://www.instagram.com/reel/DeLJioVRjHS", "1.9M views"], ["G", "Reel", "All I want for Christmas is… (reveal)", "Seasonal song, text setup, cut to the finished look. Easy and fun in December.", "\"Booking party looks now.\"", "https://www.instagram.com/reel/Df0fm8nvqtk", "200K views on a 2K account"], ["T", "Reel", "The question I get every week.", "\"Will my makeup last all night?\" Answer in 30 seconds, show your touch-up tricks.", "\"Ask me your question 👇\"", "", ""], ["G", "Reel", "Laughing through a bridal glam.", "Real chat with your client while you work. Jump cuts, natural sound.", "\"Tag the friend you'd get ready with.\"", "https://www.instagram.com/reel/DgSc_QCRQUq", "104K views"], ["R", "Rest", "Rest day", "Repost your best reel to stories with one line: why you made it.", "", "", ""]]}, {"t": "Week 4 · Turn followers into bookings", "s": "Keep the growth formats, add posts that make people book and message you.", "d": [["G", "Reel", "How to become a fully booked makeup artist.", "B-roll of you at work + 3 lessons on screen. Speaks to other artists and shows you're in demand.", "\"Which one are you doing already?\"", "https://www.instagram.com/reel/Df-WhG8M6kB", "98K views on a 5K account"], ["T", "Reel", "The reaction.", "Not the makeup, the face of the client seeing herself (with permission). That's what people pay for.", "\"Want this moment? DM me MAKEUP.\"", "", ""], ["G", "Reel", "POV: I stopped doing bridal and started teaching.", "Even if you still do bridal: share what you teach or could teach. Mix of reactions and talking to camera.", "\"Would you want a lesson?\"", "https://www.instagram.com/reel/DgTd1JPNe1G", "81K views"], ["T", "Reel", "My makeup is NOT for you if…", "3 honest points (e.g. you want it tomorrow, you want the cheapest). Filters and builds trust.", "", "", ""], ["G", "Reel", "Client: \"I want to look like me, just better.\"", "Repeat your best transformation format with a new client.", "\"Would you say this?\"", "https://www.instagram.com/reel/DfiCesdIznq", "your best format again"], ["T", "Story", "Behind the scenes: a busy booking day", "3–4 stories: your kit, the drive, one finished look, a message from a happy client (with permission).", "\"Reply MAKEUP to this story.\"", "", ""], ["G", "Reel", "Pray this over your business.", "Calm voiceover about building your business + footage of you setting up your chair and kit.", "\"Save it for a hard week.\"", "https://www.instagram.com/reel/DeI8MgMhIeS", "217K views on a 2K account"], ["T", "Reel", "Comment PRICES and I'll send you my packages.", "A simple page with bridal, event and lesson prices. You start a conversation.", "Keyword in the caption too.", "", ""], ["T", "Reel", "What I learned from 30 days of posting", "Be honest: what worked, what didn't, what's next.", "\"Follow to see month two.\"", "", ""]]}];
+let i=0;const cal=document.getElementById('cal'),weeks=document.getElementById('weeks');
+const esc=s=>s.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let calHtml='',wHtml='';
+W.forEach((w,wi)=>{
+  let cards='';
+  w.d.forEach(d=>{i++;const [k,f,h,what,cta,url,seen]=d;const cls=k==='G'?'r':(k==='T'?'t':'rest');const kind=k==='G'?'Growth':(k==='T'?'Trust':'Rest');
+    calHtml+=`<a class="${cls}" href="#day${i}"><b>${i}</b><span>${kind}</span></a>`;
+    cards+=`<article class="day${k==='R'?' rest':''}" id="day${i}"><div class="top"><span class="n">Day ${i} · ${esc(f)}</span><span class="tag${k==='G'?' reel':(k==='T'?' trust':'')}">${kind}</span></div><p class="hook">${esc(h)}</p><p>${esc(what)}</p>${cta?`<p class="k">CTA: ${esc(cta)}</p>`:''}${url?`<p class="seen"><a href="${esc(url)}">See the format that worked${seen?' · '+esc(seen):''} ↗</a></p>`:''}</article>`;});
+  wHtml+=`<section class="week"><h2>${esc(w.t)}</h2><p class="sub">${esc(w.s)}</p><div class="days">${cards}</div></section>`;
+});
+cal.innerHTML=calHtml;weeks.innerHTML=wHtml;
+}
+</script>
+</body>
+</html>
